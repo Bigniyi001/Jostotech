@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BrightBeam Tech | Projectors, phones and CCTV in Ikeja</title>
+<meta name="claude:search" content="Website for BrightBeam Tech in Ikeja, Lagos: projector sales, 
+repair and installation, phone sales and swap, and CCTV installation. Visitors browse services,
+ read FAQs and send a booking request on WhatsApp. Teal and orange one-page layout.">
+
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0b3a3e;--orange:#c9481f;--page:#fff;--soft:#f4f5f5;--card:#fff;
+--ink:#0b3a3e;--mute:#566667;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);
+padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--page:#0e1718;
+--soft:#152224;--card:#1c2d2f;--ink:#eef5f4;--mute:#a9bcbc}}
+
+
+:root[data-theme=dark]{color-scheme:dark;--page:#0e1718;--soft:#152224;--card:#1c2d2f;
+--ink:#eef5f4;--mute:#a9bcbc}
+*{box-sizing:border-box;margin:0}
+
+
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+
+body{background:var(--page);color:var(--ink);font:17px/1.6 "Familjen Grotesk",system-ui,sans-serif}
+
+h1,h2,h3{line-height:1.15}h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:clamp(1.9rem,5vw,2.8rem);
+margin-bottom:14px}
+
+h4{line-height:1.15;text-align: right;}h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:clamp(1.9rem,5vw,2.8rem);
+margin-bottom:14px}
+
+section,header,footer{padding:60px max(20px,calc(50% - 530px))}
+
+a{color:inherit}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700}
+
+
+nav div{display:flex;gap:22px;align-items:center}nav div a{text-decoration:none}
+
+@media(max-width:700px){nav .l{display:none}}
+
+.btn{display:inline-block;background:var(--orange);color:#fff;border:1px solid var(--orange);border-radius:99px;
+padding:11px 24px;text-decoration:none;font-weight:700}
+.ghost{background:none;border-color:#ffffff88}
+
+
+header{color:#fff;background:conic-gradient(from 76deg at 100% 18%,transparent,#bfe9e633 14deg,
+#bfe9e60a 28deg,transparent 30deg),var(--teal);padding-top:22px;padding-bottom:120px}
+
+
+header h1{margin:80px 0 18px;max-width:11ch}
+
+header p{max-width:34ch;margin-bottom:28px}
+
+.row{display:flex;gap:12px;flex-wrap:wrap}
+
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+
+.chips{
+  list-style:none;
+  padding:0;
+  margin-top:26px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.chips li{
+  border:1px solid rgba(255,255,255,.27);
+  border-radius:99px;
+  padding:6px 14px;
+  font-size:.9rem;
+  color:#fff;
+}
+
+.card{background:var(--card);color:var(--ink);border-radius:12px;padding:26px;box-shadow:0 8px 30px #0001}
+
+.card p{color:var(--mute);margin:8px 0 14px}.card a{color:var(--orange);font-weight:700}
+
+.Myimage{border-radius: 10px;}
+
+.orange{background:var(--orange);color:#fff;padding-top:0}
+
+.orange .grid{position:relative;top:-70px;margin-bottom:-20px;margin-left: 10px;}
+
+.lead{font-size:clamp(1.4rem,3.6vw,2rem);line-height:1.35;max-width:30ch;margin-bottom:24px}
+
+.white{background:#fff;color:var(--orange)}
+
+.soft{background:var(--soft);border-radius:40px 40px 0 0;text-align:center}
+
+.soft>p{max-width:52ch;margin:0 auto 32px;color:var(--mute)}
+
+.soft .card{text-align:left}
+
+.tag{display:inline-block;border:1px solid var(--orange);color:var(--orange);border-radius:99px;padding:3px 16px;
+margin-bottom:12px}.dark{background:var(--teal);color:#fff;text-align:center}
+
+.dark p{max-width:52ch;margin:0 auto 24px}
+
+.quotes{margin-top:30px;text-align:left}.quotes div{border:1px solid #ffffff55;border-radius:12px;padding:24px}
+
+.fab{
+    position: fixed;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom,0px));
+    background: #1fa855;
+    color: #fff;
+    border-radius: 29px;
+    padding: 10px,18px;
+    font-weight: 500;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0,0,0,.35);
+    z-index: 5;
+}
+
+details{background:var(--soft);border-radius:12px;padding:20px 24px;margin-top:14px;font-size:1.15rem}
+
+summary{cursor:pointer;font-weight:700}details p{margin-top:10px;color:var(--mute);font-size:1rem}
+
+label{display:block;font-weight:700;margin-bottom:14px}
+
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;color:var(--ink);
+background:var(--card);border:1px solid #8886;border-radius:10px}
+.book{max-width:600px;margin:auto}
+footer{background:var(--teal);color:#fff}
+.art{display:block;width:100%;height:auto;border-radius:10px;background:#16484d;margin-bottom:16px}
+.hero{max-width:640px;margin:44px 0 0}
+.photo{border-radius:14px;overflow:hidden;background:#07282b;margin-bottom:56px}.photo .art{border-radius:0;
+margin:0}.photo>div{padding:28px 20px}
+
+.av{width:64px;height:64px;border-radius:50%;background:#d8e4e3;display:block;margin-bottom:14px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+
+<symbol id="proj" viewBox="0 0 320 180">
+    <path d="M112 108L320 12v160z" fill="#cdf3ee" opacity=".28"/>
+    <rect x="28" y="80" width="142" height="62" rx="12" fill="#eef3f3"/>
+    <circle cx="128" cy="111" r="23" fill="#0b2a2e"/>
+    <circle cx="128" cy="111" r="13" fill="#5ec9c0"/>
+    <circle cx="122" cy="105" r="4" fill="#fff"/>
+    <path d="M46 96h40M46 108h40M46 120h40" stroke="#8aa" stroke-width="4"/>
+    <path d="M48 142v12M148 142v12" stroke="#eef3f3" stroke-width="10"/>
+</symbol>
+
+<symbol id="mount" viewBox="0 0 320 180">
+    <rect x="150" y="55" width="145" height="95" fill="#e9fbf8"/>
+    <path d="M175 130l35-40 25 25 20-20 25 35z" fill="#5ec9c0"/>
+    <path d="M65 0v32" stroke="#ccd" stroke-width="9"/>
+    <rect x="28" y="30" width="80" height="34" rx="8" fill="#fff"/>
+    <circle cx="94" cy="47" r="10" fill="#c9481f"/>
+    <path d="M108 47l42 8v95z" fill="#fff" opacity=".2"/>
+</symbol>
+
+<symbol id="phone" viewBox="0 0 320 180">
+    <g transform="rotate(-10 110 95)">
+        <rect x="75" y="22" width="76" height="144" rx="14" fill="#fff"/>
+        <rect x="82" y="36" width="62" height="112" rx="5" fill="#c9481f"/>
+    </g>
+    <g transform="rotate(10 215 95)">
+        <rect x="178" y="22" width="76" height="144" rx="14" fill="#fff"/>
+        <rect x="185" y="36" width="62" height="112" rx="5" fill="#5ec9c0"/>
+    </g>
+    <path d="M148 78h32l-9-9m9 29h-32l9 9" stroke="#fff" stroke-width="5" fill="none"/>
+</symbol>
+
+<symbol id="cctv" viewBox="0 0 320 180">
+    <path d="M40 30v80h55" stroke="#ccd" stroke-width="12" fill="none"/>
+    <g transform="rotate(14 160 80)">
+        <rect x="80" y="50" width="150" height="62" rx="20" fill="#fff"/>
+        <rect x="92" y="38" width="160" height="18" rx="9" fill="#c9481f"/>
+        <circle cx="222" cy="81" r="24" fill="#0b2a2e"/>
+        <circle cx="222" cy="81" r="11" fill="#5ec9c0"/>
+    </g>
+    <circle cx="120" cy="80" r="5" fill="#c9481f"/>
+</symbol>
+
+<symbol id="person" viewBox="0 0 64 64">
+    <circle cx="32" cy="24" r="12" fill="#0b3a3e"/>
+    <path d="M10 64c0-32 44-32 44 0z" fill="#0b3a3e"/>
+</symbol>
+
+</svg>
+
+<header>
+<nav><span>Jostotech Projector</span>
+    <div>
+        <a class="l" href="#services">Services</a><a class="l" href="#faq">FAQ</a>
+    <a class="btn" href="#book">Book a visit</a>
+</div>
+</nav>
+
+<h1>Projectors, phones and CCTV, sorted.</h1>
+
+<p>Sales, repairs and installation from one team in Ikeja, Lagos.</p>
+
+<div class="row">
+    <a class="btn ghost" href="#services">See services</a>
+    <a class="btn" href="#book">Get a quote</a></div>
+
+    <ul class="chips">
+        <li>Projector sales and repair</li>
+        <li>Phone sales and swap</li>
+        <li>CCTV installation</li>
+      </ul>
+
+<img src="file_0000000084b88210930294615a3bf65f.png" alt="pic of a man installing projector"
+ class="art hero" viewBox="0 0 320 180" role="img" aria-label="Projector">
+
+</header>
+
+<section class="orange">
+<div class="grid">
+    <div class="card"><img src="3978e7abdc2fef7986d4d9d5dc26aec5.jpg" alt="pic of a projector"
+        class ="Myimage" height="140px" width="220px">
+        <h3>Projector repair and sales</h3>
+        <p>Dim picture, overheating or no display. We fix it or help you replace it.</p>
+        <a href="#book">Book repair</a></div>
+
+<div class="card"><img src="754b1e9ed586f38596b68e2790d93ae5.jpg"
+     class ="Myimage" height="140px" width="220px">
+     <h3>Projector installation</h3>
+     <p>Mounting, screens and cabling for halls, offices and classrooms.</p>
+     <a href="#book">Book installation</a></div>
+
+<div class="card"><img src="4bebac1d1f0542ea068ade16d045a7ca.jpg" alt="picture of phones"
+    class ="Myimage" height="140px" width="220px">
+     <h3>Phone sales and swap</h3><p>Buy a phone, or trade in your old one towards another.</p>
+     <a href="#book">Ask about a swap</a></div>
+
+<div class="card"><img src= "443e2f19d271eaf9e2e4602f6352b5d6.jpg" 
+    class ="Myimage" height="140px" width="220px">
+    <h3>CCTV installation</h3>
+    <p>Cameras for homes and shops, with viewing set up on your phone.</p>
+    <a href="#book">Book a site visit</a></div>
+
+</div>
+<p class="lead">One number for the screen in your hall, the phone in your pocket and the cameras at your gate.</p>
+
+<a class="btn white" href="#book">Talk to us</a>
+
+</section>
+
+<section class="soft" id="services">
+
+<h2>How we can help</h2>
+
+<p>Pick what you need. We confirm the price before any work starts.</p>
+<div class="grid">
+<div class="card">
+    <span class="tag">Projectors</span>
+    <h3>Maintenance</h3><p>Filter cleaning, lamp checks and alignment to prevent breakdowns.</p></div>
+
+<div class="card">
+    <span class="tag">Projectors</span>
+    <h3>Repair</h3><p>Lamp, power, board and overheating faults diagnosed.</p></div>
+
+<div class="card">
+    <span class="tag">Phones</span>
+    <h3>Buy or swap</h3><p>We check your old phone, value it and you pay the difference.</p></div>
+
+<div class="card">
+    <span class="tag">Security</span>
+    <h3>CCTV setup</h3><p>Camera placement, wiring, recorder and remote viewing.</p></div>
+</div>
+</section>
+
+<section class="dark">
+<div class="photo"><img src="Gadget.jpg"
+     height="500px" width="500px" class="art">
+     <div>
+         <h2>Fast. Quality. Friendly.</h2>
+         <p>Projectors, phones and cameras handled by one team.</p>
+         <a class="btn white" href="#services">Our services</a></div></div>
+
+<h2>Diagnosis first, then a clear quote</h2>
+
+<p>Tell us the problem. We inspect it, explain the cause in plain words and give you the price. 
+    You decide whether we go ahead.</p>
+
+<a class="btn" href="#book">Start a request</a>
+
+<h2 style="margin-top:60px">What customers say</h2>
+
+<div class="grid quotes">
+<div><svg class="av" viewBox="0 0 64 64"><use href="#person"/></svg>⭐⭐⭐⭐☆
+<br> "I am really impressed with the projector installation. The work was neat, properly arranged.
+Everything was installed prefectly, with great attention to detail.
+I highly recommend them to anyone looking for a reliable projector installation service."</div>
+
+<div><svg class="av" viewBox="0 0 64 64"><use href="#person"/></svg>⭐⭐⭐⭐⭐
+<br>"Excellent customer service and a smooth purchasing experience!
+The was phone was exactly as advertised, in perfect condition, and 
+delivered with no issues. I am absolutely satisfied with my purchase.
+Definitely a trusted place to buy quality phones!"</div>
+
+<div><svg class="av" viewBox="0 0 64 64"><use href="#person"/></svg>⭐⭐⭐⭐☆
+<br>"I'm really impressed with the projector repair and maintenance service.
+My projector is now working prefectly, just like new. The technician was professional and knowledgeable.
+I would recommend to anyone needing projector repairs or maintenance</div>
+
+</div>
+</section>
+
+<section id="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Do you come to my location?</summary>
+    <p>Installation is done on site. For repairs, send us a message and we’ll agree on a visit or drop-off.</p>
+</details>
+
+<details><summary>How much will my repair cost?</summary>
+    <p>It depends on the fault and model. You get a quote after diagnosis.</p>
+</details>
+
+<details><summary>How does phone swap work?</summary>
+    <p>Bring your phone, we inspect and value it, then you pay the balance for the one you want.
+         Come with proof of ownership.</p>
+</details>
+
+<details><summary>Can I watch my cameras from my phone?</summary>
+    <p>Yes, with a compatible recorder or camera and an internet connection.</p>
+</details>
+
+</section>
+
+<section id="book" style="background:var(--soft)">
+
+<div class="book">
+
+<h2>Book a visit or ask for a quote</h2>
+
+<label>Your name<input id="n" autocomplete="name"></label>
+
+<label>Service<select id="s"><option>Projector repair or maintenance</option>
+    <option>Projector sales</option>
+    <option>Projector installation</option>
+    <option>Phone sales or swap</option>
+    <option>CCTV installation</option>
+    <option>Projector Rentals</option>
+</select></label>
+
+<label>Details<textarea id="d" rows="3"></textarea></label>
+
+<a class="btn" id="w" target="_blank" rel="noopener">Send on WhatsApp</a>
+
+</div>
+</section>
+
+<footer><h3>Jostotech Projector</h3><p>Ikeja, Lagos. WhatsApp: +234 816 773 6474</p></footer>
+
+<footer><h4>All right reserved.</h4></footer>
+
+<a class="fab" target="blank" rel="noopener"
+href="https://wa.me/2348167736474? text=Hello%2c%">
+Chat on WhatsApp</a>
+
+
+
+
+
+<script>
+const NUMBER="2348167736474"; // replace with the business WhatsApp number
+const g=i=>document.getElementById(i);
+function link(){g("w").href="https://wa.me/"+2348167736474+"?text="+encodeURIComponent("Hello, I’m "+g("n").value+". I need: "+g("s").value+". "+g("d").value)}
+["n","s","d"].forEach(i=>g(i).addEventListener("input",link));link();
+</script>
+</body>
+</html>
